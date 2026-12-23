@@ -102,7 +102,7 @@ export function LoanApplicationPaperPreview({
   loan,
   fundName: fundNameProp,
 }: LoanApplicationPaperPreviewProps) {
-  const fundName = docData.fundName || fundNameProp || 'Amanah Cooperative Society';
+  const fundName = docData.fundName || fundNameProp || 'Hayabasa Cooperative Society';
   const ccy = docData.request.currency || 'BDT';
   const round = docData.shuraReviewRound || loan?.shuraReviewRound || 1;
   const requiredSigs = Math.max(5, docData.shuraRequiredSignatures || 5);
@@ -172,7 +172,7 @@ export function LoanApplicationPaperPreview({
 
   const qrPayload = useMemo(
     () =>
-      `AMANAH-QARD-HASAN|APP:${docData.applicationId}|LOAN:${docData.loanId}|SHA256:${docData.documentSha256}`,
+      `HAYABASA-QARD-HASAN|APP:${docData.applicationId}|LOAN:${docData.loanId}|SHA256:${docData.documentSha256}`,
     [docData.applicationId, docData.loanId, docData.documentSha256]
   );
   const [qrDataUrl, setQrDataUrl] = useState<string | null>(null);

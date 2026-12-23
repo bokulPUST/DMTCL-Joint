@@ -159,7 +159,7 @@ export function MemberAgreementPaperPreview({
   memberCode,
   status,
   submittedAt,
-  fundName = 'Amanah Cooperative',
+  fundName = 'Hayabasa Cooperative',
   registrationDetails: reg,
   changedFields,
   statusNote,

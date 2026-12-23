@@ -373,7 +373,7 @@ export function createEmptyDatabaseState(): DatabaseState {
   const now = new Date().toISOString();
   const fundConfig: FundConfig = {
     id: DEFAULT_FUND_CONFIG_ID,
-    fundName: 'Amanah — Savings, Investment & Interest-Free Loan Fund Group',
+    fundName: 'Hayabasa — Savings, Investment & Interest-Free Loan Fund Group',
     currency: 'BDT',
     monthlyContributionAmount: 3000,
     maxLoanAmount: 50000,

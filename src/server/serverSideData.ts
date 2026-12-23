@@ -408,21 +408,21 @@ export async function getPublicAgreementVerification(
 ): Promise<{ verification: PublicAgreementVerification | null; projectHeading: string }> {
   try {
     const state = await loadDatabaseState();
-    const projectHeading = state.fundConfig?.fundName?.trim() || 'Amanah Cooperative';
+    const projectHeading = state.fundConfig?.fundName?.trim() || 'Hayabasa Cooperative';
     const verification = verifyDigitalAgreementByToken(state, token);
     return { verification, projectHeading };
   } catch (err) {
     console.warn('[SSR] Public agreement verification lookup failed:', err);
-    return { verification: null, projectHeading: 'Amanah Cooperative' };
+    return { verification: null, projectHeading: 'Hayabasa Cooperative' };
   }
 }
 
 export async function getPublicFundHeading(): Promise<string> {
   try {
     const cfg = await loadFundConfigOnly();
-    return cfg.fundName?.trim() || 'Amanah Cooperative';
+    return cfg.fundName?.trim() || 'Hayabasa Cooperative';
   } catch {
-    return 'Amanah Cooperative';
+    return 'Hayabasa Cooperative';
   }
 }
 

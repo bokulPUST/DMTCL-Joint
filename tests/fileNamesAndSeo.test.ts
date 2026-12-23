@@ -21,7 +21,7 @@ describe('semantic download filenames and header safety', () => {
         dateStamp: '2026-12-14',
         ext: '.PDF',
       })
-    ).toBe('amanah-qard-hasan-dossier-ln-2026-004-2026-12-14.pdf');
+    ).toBe('hayabasa-qard-hasan-dossier-ln-2026-004-2026-12-14.pdf');
   });
 
   it('strips CRLF, quotes, and path separators from Content-Disposition headers', () => {

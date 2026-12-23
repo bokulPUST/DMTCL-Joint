@@ -328,7 +328,7 @@ export function buildMembershipApplicationPdfFileName(
   const dateStamp = date.toISOString().slice(0, 10);
   const slug =
     sanitizeCapitalizedFileSegment(input.memberCode || input.applicantName) || 'Applicant';
-  return `Amanah-Digital-Agreement-${slug}-${dateStamp}.pdf`;
+  return `Hayabasa-Digital-Agreement-${slug}-${dateStamp}.pdf`;
 }
 
 /**
@@ -529,7 +529,7 @@ function renderMainAgreementSection(
     memberCode,
     status,
     submittedAt,
-    fundName = 'Amanah Cooperative',
+    fundName = 'Hayabasa Cooperative',
     registrationDetails: reg,
   } = input;
 
@@ -1587,7 +1587,7 @@ function renderMainAgreementSection(
 }
 
 /**
- * Builds the official A4 jsPDF document for an Amanah Cooperative Membership
+ * Builds the official A4 jsPDF document for an Hayabasa Cooperative Membership
  * Application & Digital Agreement, automatically selecting the most legible
  * layout density so the complete Main Agreement (Sections 01 through Digital
  * Agreement & Signatures, including optional Bank Info and Social Media)
@@ -1668,7 +1668,7 @@ export async function buildMembershipApplicationPdfDocument(
     memberCode,
     status,
     submittedAt,
-    fundName = 'Amanah Cooperative',
+    fundName = 'Hayabasa Cooperative',
     registrationDetails: reg,
   } = input;
 
@@ -2076,7 +2076,7 @@ export async function buildMembershipApplicationPdfDocument(
 
 /**
  * Generates and downloads a well-organized, official A4 PDF of a
- * submitted Amanah Cooperative Membership Application Form, laid out so
+ * submitted Hayabasa Cooperative Membership Application Form, laid out so
  * the full application and agreement always stay cleanly onto Page 1.
  *
  * All labels and dropdown values (gender, marital status, relation, addresses)

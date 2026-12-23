@@ -78,7 +78,7 @@ export function buildMonthlyFundSummaryData(
   const syntheticViewer: PublicUser = {
     id: 'system-report',
     name: 'System Report',
-    email: 'system@amanah.local',
+    email: 'system@hayabasa.local',
     role: 'admin',
     memberCode: 'SYS',
     status: 'active',
@@ -184,7 +184,7 @@ export function generateMonthlyFundSummaryPdfBuffer(
   doc.setTextColor(255, 255, 255);
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(15);
-  doc.text('AMANAH COOPERATIVE TREASURY', margin, 12);
+  doc.text('HAYABASA COOPERATIVE TREASURY', margin, 12);
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(9.5);
   doc.text(`Monthly Fund Audit & Activity Summary — Period: ${summary.monthKey}`, margin, 18.5);
@@ -204,7 +204,7 @@ export function generateMonthlyFundSummaryPdfBuffer(
 
   // Executive KPI Grid (2 columns x 3 rows)
   const kpis: Array<[string, string]> = [
-    ['Amanah Height (Total Raised)', fmtMoney(summary.amanahHeight, summary.currency)],
+    ['Hayabasa Height (Total Raised)', fmtMoney(summary.amanahHeight, summary.currency)],
     ['Current Available Balance', fmtMoney(summary.currentBalance, summary.currency)],
     ['Active Qard Hasan Principal', fmtMoney(summary.activeQardHasanTotal, summary.currency)],
     [

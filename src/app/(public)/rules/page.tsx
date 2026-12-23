@@ -9,22 +9,22 @@ import { prefetchRulesPageState } from '../../../server/serverSideData.ts';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Cooperative Rules & Shariah Charter — Amanah',
+  title: 'Cooperative Rules & Shariah Charter — Hayabasa',
   description:
-    'Read the complete Amanah Cooperative Constitution (2027–2036), Shariah governance rules, loan policy, and official constitution PDF.',
+    'Read the complete Hayabasa Cooperative Constitution (2027–2036), Shariah governance rules, loan policy, and official constitution PDF.',
   alternates: { canonical: '/rules' },
   openGraph: {
-    title: 'Cooperative Rules & Shariah Charter — Amanah',
+    title: 'Cooperative Rules & Shariah Charter — Hayabasa',
     description:
-      'Read the complete Amanah Cooperative Constitution (2027–2036), Shariah governance rules, loan policy, and official constitution PDF.',
+      'Read the complete Hayabasa Cooperative Constitution (2027–2036), Shariah governance rules, loan policy, and official constitution PDF.',
     url: '/rules',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Cooperative Rules & Shariah Charter — Amanah',
+    title: 'Cooperative Rules & Shariah Charter — Hayabasa',
     description:
-      'Complete Amanah Cooperative Constitution (2027–2036) and Shariah governance rules.',
+      'Complete Hayabasa Cooperative Constitution (2027–2036) and Shariah governance rules.',
   },
 };
 

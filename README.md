@@ -1,4 +1,4 @@
-# Amanah
+# Hayabasa
 
 An encrypted, Shariah-governed cooperative fund management and member community platform built with **Next.js 16 (App Router)**, **Express 5**, **TypeScript**, and **Tailwind CSS v4**. Members contribute monthly via Bank or Mobile Financial Services (MFS), track repayment schedules and participation streaks, democratically vote on 0% interest **Qard Hasan** loans using an anonymized 2/3 supermajority quorum, collaborate in a moderated **Community** hub with encrypted 1-on-1 messaging, and transition accumulated capital into vetted Halal real-economy investments upon reaching a pre-specified maturity date.
 
@@ -159,11 +159,11 @@ FIREBASE_PROJECT_ID=  # Optional override for firebase-applet-config.json projec
 
 ## Export Policy
 
-Amanah provides transparent, self-service and assisted record exports so every cooperative member can obtain an accurate summary of their contributions, Qard Hasan loan repayments, and cooperative equity for personal accounting, Zakat calculation, or external verification.
+Hayabasa provides transparent, self-service and assisted record exports so every cooperative member can obtain an accurate summary of their contributions, Qard Hasan loan repayments, and cooperative equity for personal accounting, Zakat calculation, or external verification.
 
 ### 1. Member Self-Service Exports (Personal Records)
 Active authenticated members can download their personal financial records anytime from **Dashboard -> Transaction History**:
-- **CSV Ledger Summary (`Export CSV`)**: Downloads a UTF-8 spreadsheet (`amanah-transactions-YYYY-MM-DD.csv`) scoped to your current filters (type, status, and search query). Columns include transaction type, member code/name, description, billing or due period, submission/verification timestamp, payment channel/provider, reference ID, status, and amount.
+- **CSV Ledger Summary (`Export CSV`)**: Downloads a UTF-8 spreadsheet (`hayabasa-transactions-YYYY-MM-DD.csv`) scoped to your current filters (type, status, and search query). Columns include transaction type, member code/name, description, billing or due period, submission/verification timestamp, payment channel/provider, reference ID, status, and amount.
 - **PDF Financial Statement (`Download PDF Statement`)**: Generates an itemized A4 statement summarizing your approved monthly contributions, active loan balance, verified installment repayments, and chronological ledger entries.
 - **Annual Zakat & Equity Statement (`Zakat & Equity PDF`)**: Generates an annual cooperative equity summary showing paid-in contributions, distributed post-maturity Halal profit dividends, outstanding Qard Hasan liabilities, net cooperative equity, and an indicative `2.5%` Zakat reference calculation.
 
@@ -195,7 +195,7 @@ If a member cannot access the self-service dashboard (for example, following acc
 
 ## Development History
 
-Chronological summary of major engineering milestones across the **Amanah** cooperative platform:
+Chronological summary of major engineering milestones across the **Hayabasa** cooperative platform:
 
 1. **Foundation & Security-First Monolith (`Next.js 16` + `Express` + Cryptographic Vault)**
    - Unified Next.js App Router frontend and Express API server on port `3000` with security headers, rate-limited endpoints (`rateLimit.ts`), and HttpOnly JWT cookie sessions (`auth.ts`).

@@ -6,12 +6,12 @@ import { prefetchLoginPageState } from '../../../server/serverSideData.ts';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Sign In — Amanah',
-  description: 'Securely sign in to the Amanah Co-op Treasury member dashboard.',
+  title: 'Sign In — Hayabasa',
+  description: 'Securely sign in to the Hayabasa Co-op Treasury member dashboard.',
   alternates: { canonical: '/login' },
   openGraph: {
-    title: 'Sign In — Amanah',
-    description: 'Securely sign in to the Amanah Co-op Treasury member dashboard.',
+    title: 'Sign In — Hayabasa',
+    description: 'Securely sign in to the Hayabasa Co-op Treasury member dashboard.',
     url: '/login',
     type: 'website',
   },
